@@ -1,0 +1,79 @@
+.logo-resizing {
+    height: 65px;
+}
+
+.addToCart-class {
+    width: 200px;
+    margin-left: 10px;
+}
+
+.nav-item {
+    margin-left: 10px;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+
+.nav-item:hover {
+    margin-left: 10px;
+    background-color: green;
+    border-radius: 10px;
+    color: white
+}
+
+.nav-item a:hover {
+    color: white
+}
+
+.active-class {
+    background-color: green;
+    border-radius: 10px;
+    color: white;
+}
+
+.same-class:hover {
+    transition: 1s;
+    background-color: green;
+    color: white;
+}
+
+.list-style {
+    text-decoration: none;
+    color: black;
+    padding: 4px;
+    border-radius: 5px;
+}
+
+.list-style:hover {
+    transition: 1s;
+    background-color: green;
+    color: white;
+}
+
+
+.img-container {
+    overflow: hidden;
+    position: relative;
+}
+
+.zoom-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.img-container:hover .zoom-img {
+    transform: scale(1.2);
+}
+
+.p-formatter {
+    text-align: justify;
+}
+
+.additional-style {
+    border: 1px solid #ffc107;
+    border-radius: 20px;
+    background: #FFF3CD;
+    padding: 10px;
+}

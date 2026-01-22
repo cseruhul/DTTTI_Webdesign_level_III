@@ -1,0 +1,35 @@
+.logo-size {
+    width: 65px;
+}
+
+.nav-item {
+    /* background-color: blanchedalmond; */
+    /* margin-left: 10px; */
+    border-left: 1px solid #08778d;
+    padding: 0 20px;
+    transition: 1s;
+
+}
+
+.nav-item a {
+    font-weight: bold;
+}
+
+.nav-item:hover {
+    background-color: #00496d;
+}
+
+.nav-item a:hover {
+    color: rgb(255, 255, 255);
+}
+
+.footer-text-style {
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    padding: 0 50px;
+}
+
+.p_formatter {
+    text-align: justify;
+}

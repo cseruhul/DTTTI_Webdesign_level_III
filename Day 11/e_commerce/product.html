@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>semiXindent Product</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Nav Section starts here  -->
+    <nav class="navbar navbar-expand-lg bg-warning">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img src="images/logo.png" class="img-fluid logo-resizing"
+                    alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active-class" href="product.html">Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="productdetails.html">Product-Details</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Signup</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu bg-warning">
+                            <li><a class="dropdown-item same-class" href="#">My Account</a></li>
+                            <li><a class="dropdown-item same-class" href="#">Wishlist</a></li>
+                            <li><a class="dropdown-item same-class" href="login.html">Login</a></li>
+                            <li><a class="dropdown-item same-class" href="signup.html">Signup</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2  bg-warning-subtle" type="search" placeholder="Search"
+                        aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                    <button class="btn btn-outline-success addToCart-class" type="button">Add to Cart</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav Section ends here  -->
+
+    <!-- Breadcrumb Sectioni Starts here  -->
+    <nav class="container" aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Library</li>
+        </ol>
+    </nav>
+    <!-- Breadcrumb Sectioni Ends here  -->
+
+    <!-- Categori Accordion Left-pan Starts here  -->
+    <section class="container bg-warning-subtle">
+        <div class="row">
+            <div class="col-4 left-pan">
+                <div class="heading-section shadow ">
+                    <h2 class="h2 text-success my-3 p-2"><span
+                            class="border-bottom border-2 border-success">Categories</span></h2>
+                </div>
+
+                <div class="accordion mb-3">
+                    <div class="accordion accordion-flush" id="accordionFlushExample">
+
+
+                        <!-- Food Items Start here  -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseOne" aria-expanded="false"
+                                    aria-controls="flush-collapseOne">
+                                    Food Item
+                                </button>
+                            </h2>
+                            <div id="flush-collapseOne" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+
+                                    <!-- food item list starts here  -->
+                                    <div class="list-group ">
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Tea</h5>
+                                                <small><b>12</b></small>
+                                            </div>
+                                        </a>
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Dates</h5>
+                                                <small><b>08</b></small>
+                                            </div>
+                                        </a>
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Dry Fruits</h5>
+                                                <small><b>15</b></small>
+                                            </div>
+                                        </a>
+
+                                    </div>
+                                    <!-- food item list ends here  -->
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Food Items End here  -->
+
+
+                        <!-- Electronic Item Section Start Here -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                                    aria-controls="flush-collapseTwo">
+                                    Electronics
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+
+                                    <!-- Electronics item starts here -->
+                                    <div class="list-group ">
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Desktop</h5>
+                                                <small><b>12</b></small>
+                                            </div>
+                                        </a>
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Laptop</h5>
+                                                <small><b>08</b></small>
+                                            </div>
+                                        </a>
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Phone</h5>
+                                                <small><b>15</b></small>
+                                            </div>
+                                        </a>
+
+                                    </div>
+                                    <!-- Electronics item ends here -->
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Electronic Item Section End Here -->
+
+
+
+                        <!-- Cloaths Item Section Start Here -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseThree" aria-expanded="false"
+                                    aria-controls="flush-collapseThree">
+                                    Cloaths
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse"
+                                data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    <!-- cloath Sub section Starts here -->
+                                    <div class="list-group ">
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Gents Corner</h5>
+                                                <small><b>12</b></small>
+                                            </div>
+                                        </a>
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Ladies Corner</h5>
+                                                <small><b>08</b></small>
+                                            </div>
+                                        </a>
+                                        <a href="#" class="list-style">
+                                            <div class="d-flex w-100 justify-content-between">
+                                                <h5 class="mb-1">Babies Corner</h5>
+                                                <small><b>15</b></small>
+                                            </div>
+                                        </a>
+
+                                    </div>
+                                    <!-- cloath Sub section Ends here -->
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Cloaths Item Section Ends Here -->
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-8 right-pan">
+                <!-- All Products Section Starts Here  -->
+                <section class="container bg-warning-subtle p-3">
+                    <div class="heading-section shadow ">
+                        <h2 class="h2 text-success p-3"><span class="border-bottom border-2 border-success">New
+                                Products</span></h2>
+                    </div>
+                    <div class="row">
+
+                        <div class="col-3 my-4">
+                            <div class="card">
+                                <img src="images/p1.jpg" class="card-img-top" alt="...">
+                                <hr>
+                                <div class="card-body">
+                                    <h5 class="card-title">Kalojira Oil</h5>
+                                    <p class="card-text"><b>Price: </b> BDT 550 Taka.</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-3 my-4">
+                            <div class="card">
+                                <img src="images/p2.jpg" class="card-img-top" alt="...">
+                                <hr>
+                                <div class="card-body">
+                                    <h5 class="card-title">Kalojira Oil</h5>
+                                    <p class="card-text"><b>Price: </b> BDT 550 Taka.</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-3 my-4">
+                            <div class="card">
+                                <img src="images/p3.jpg" class="card-img-top" alt="...">
+                                <hr>
+                                <div class="card-body">
+                                    <h5 class="card-title">Kalojira Oil</h5>
+                                    <p class="card-text"><b>Price: </b> BDT 550 Taka.</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-3 my-4">
+                            <div class="card">
+                                <img src="images/p4.jpg" class="card-img-top" alt="...">
+                                <hr>
+                                <div class="card-body">
+                                    <h5 class="card-title">Kalojira Oil</h5>
+                                    <p class="card-text"><b>Price: </b> BDT 550 Taka.</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-3 my-4">
+                            <div class="card">
+                                <img src="images/p5.jpg" class="card-img-top" alt="...">
+                                <hr>
+                                <div class="card-body">
+                                    <h5 class="card-title">Kalojira Oil</h5>
+                                    <p class="card-text"><b>Price: </b> BDT 550 Taka.</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-3 my-4">
+                            <div class="card">
+                                <img src="images/p6.jpg" class="card-img-top" alt="...">
+                                <hr>
+                                <div class="card-body">
+                                    <h5 class="card-title">Kalojira Oil</h5>
+                                    <p class="card-text"><b>Price: </b> BDT 550 Taka.</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-3 my-4">
+                            <div class="card">
+                                <img src="images/p7.jpg" class="card-img-top" alt="...">
+                                <hr>
+                                <div class="card-body">
+                                    <h5 class="card-title">Kalojira Oil</h5>
+                                    <p class="card-text"><b>Price: </b> BDT 550 Taka.</p>
+                                    <a href="#" class="btn btn-success">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+                <!-- All Products Section Ends Here  -->
+            </div>
+        </div>
+    </section>
+    <!-- Categori Accordion Left-pan Ends here  -->
+
+    <!-- Footer Section Starts here  -->
+    <footer class="container-fluid bg-warning py-4">
+        <div class="top-class text-center">
+            <p class="h3" id="date_time_place"><b>Time</b></p>
+        </div>
+        <div class="bottom-class text-center">
+            <p><b>Copyright &copy; 2026 All right reserved to semicolonDotCom | Powered by semiXindent.</b></p>
+        </div>
+    </footer>
+    <!-- Footer Section Ends here  -->
+
+    <script src="script/scipt.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

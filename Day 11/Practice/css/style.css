@@ -1,0 +1,77 @@
+.logo-width {
+    height: 65px;
+}
+
+.nav-item {
+    transition: 1s;
+    margin-left: 10px;
+    border-radius: 10px;
+    /* background-color: red; */
+}
+
+.nav-item:hover {
+    background-color: green;
+    color: white;
+}
+
+.nav-item a:hover {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background: green;
+}
+
+.active-class {
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+}
+
+.border-radious {
+    border-radius: 10px;
+    border-top: 2px solid green;
+}
+
+.list-item-style a {
+    list-style: none;
+}
+
+
+.zoom-container {
+    overflow: hidden;
+}
+
+.zoom-container img {
+    /* width: 100%;
+    height: 100%; */
+    object-fit: cover;
+    transition: transform .3s ease;
+}
+
+.zoom-container img:hover {
+    transform: scale(1.2);
+}
+
+
+.text-body {
+    text-align: justify;
+}
+
+p .heading {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+p .price {
+    font-size: 30px;
+}
+
+.custom-style-signup {
+    border: 2px solid #ffc107;
+    border-radius: 20px;
+}
+
+.login-border {
+    border-radius: 20px;
+}

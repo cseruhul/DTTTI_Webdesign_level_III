@@ -1,0 +1,72 @@
+.navbar-nav {
+    /* background-color: aquamarine; */
+}
+
+.nav-item {
+    border-left: 2px solid rgb(3, 40, 48);
+    width: 150px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    /* padding: 0px 5px; */
+    color: blueviolet;
+}
+
+
+.nav-item a:hover {
+    transition: 1s;
+    background-color: rgb(8, 110, 131);
+    color: rgb(13, 202, 240);
+    font-weight: bold;
+}
+
+.active-class {
+    transition: 2s;
+    background-color: rgb(8, 110, 131);
+    color: rgb(13, 202, 240);
+    font-weight: bold;
+}
+
+.logo-config {
+    width: 65px;
+}
+
+.footer-bottom {
+    text-align: center;
+    color: white;
+}
+
+.text-formatter {
+    text-align: justify;
+}
+
+.comment-img-style {
+    border: 2px solid rgb(13, 202, 240);
+    border-radius: 50px;
+}
+
+.card-border-color {
+    border: 1px solid rgb(13, 202, 240);
+    height: 200px;
+}
+
+.list-item {
+    list-style: none;
+}
+
+.list-item li {
+    font-size: 20px;
+    text-align: center;
+    background-color: rgb(13, 202, 240);
+    margin-bottom: 15px;
+    border: 2px solid rgb(8, 110, 131);
+    padding: 10px 0px;
+    font-weight: bold;
+}
+
+.list-item li:hover {
+    transition: 1s;
+    background-color: rgb(8, 110, 131);
+    color: rgb(13, 202, 240);
+    font-weight: bold;
+}

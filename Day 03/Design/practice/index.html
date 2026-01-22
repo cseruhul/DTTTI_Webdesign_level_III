@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>HTML Form Practice</h2>
+    <form>
+        <label for="nm">Name: </label>
+        <input type="text" name="nm" id="nm" placeholder="Please enter your Name" size="50" required><br>
+
+        <label for="em">E-mail: </label>
+        <input type="email" name="em" id="em" placeholder="Please enter your E-mail" size="50"><br>
+
+        <label for="pw">Password: </label>
+        <input type="password" name="pw" placeholder="Please enter Your Password" size="50" minlength="6"
+            maxlength="12"><br>
+        <label for="ph">Phone: </label>
+        <input type="tel" name="ph" placeholder="Please enter your phone number" pattern="[0-9]{11}" size="50"><br>
+
+        <label for="car">Select Your Car Model</label>
+        <br>
+        <Select name="car">
+            <option value="1" selected>Bangla Motor</option>
+            <option value="2">BMW</option>
+            <option value="3">Tesla</option>
+            <option value="4">Rols Royel</option>
+        </Select>
+
+
+        <br>
+        <label for="gender">Select One</label><br>
+        <label><input type="radio" name="gender" id="gdr" value="0" checked>Male</label>
+        <label><input type="radio" name="gender" id="gdr" value="1">Male</label>
+        <label><input type="radio" name="gender" id="gdr" value="2">Female</label>
+
+        <br>
+        <label for="dob">Please entery your Birth date: </label><br>
+        <input type="datetime-local"><br>
+
+
+        <label for="pLang">Please Select Your Favorite Programming language:</label><br>
+        <label><input type="radio" name="programming" id="pLang" value="1" checked>C++</label><br>
+        <label><input type="radio" name="programming" id="pLang" value="0">C</label><br>
+        <label><input type="radio" name="programming" id="pLang" value="2">Python</label><br>
+        <label><input type="radio" name="programming" id="pLang" value="3">Java</label><br>
+        <label><input type="radio" name="programming" id="pLang" value="4">Rubey</label><br>
+        <label>Please Select your File:</label> <br>
+        <input type="file" name="file">
+        <br><br><br>
+        <button type="submit">Submit</button>
+
+    </form>
+</body>
+
+</html>

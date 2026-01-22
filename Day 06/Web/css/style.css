@@ -1,0 +1,21 @@
+.img-sizing {
+    width: 65px;
+}
+
+.text-formatter {
+    text-align: justify;
+}
+
+.card-img-top{
+    height: 300px;
+    width: auto;
+}
+
+.comment-img-size{
+    width: 100px;
+}
+
+.gallery-image-size{
+    width: 10rem;
+    height: 10rem;
+}

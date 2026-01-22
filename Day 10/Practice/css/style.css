@@ -1,0 +1,68 @@
+.page-active-class {
+    transition: 1s;
+    color: rgb(7, 119, 141);
+    background: rgb(0, 213, 255);
+}
+
+.logo-height-width {
+    width: 65px;
+}
+
+.navbar-nav {
+    background: rgb(7, 119, 141);
+}
+
+.navbar-nav li {
+    text-align: center;
+    width: 150px;
+    border-left: 1px solid rgb(0, 213, 255);
+}
+
+.navbar-nav li a {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.navbar-nav li a:hover {
+    transition: 1s;
+    color: rgb(7, 119, 141);
+    background: rgb(0, 213, 255);
+    /* font-weight: bold; */
+    /* font-size: 20px; */
+}
+
+.text-formater {
+    text-align: justify;
+}
+
+/* .list-design {} */
+
+.list-design ul {
+    list-style: none;
+    text-align: center;
+}
+
+
+.list-design ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+.list-design ul li {
+    background-color: #0DCAF0;
+    border-radius: 10px;
+    font-size: 25px;
+    border-bottom: 2px solid rgb(7, 119, 141);
+    border-top: 2px solid rgb(7, 119, 141);
+    padding: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+.list-design ul li:hover {
+    transition: 1s;
+    background: rgb(7, 119, 141);
+    color: rgb(0, 213, 255);
+
+}

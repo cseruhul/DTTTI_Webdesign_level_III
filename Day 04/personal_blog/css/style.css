@@ -1,0 +1,12 @@
+.text-extra {
+    text-align: justify;
+}
+
+
+.image-size {
+    height: 375px;
+    width: 450px;
+    border: 2px solid gray;
+    border-radius: 25px;
+    
+}

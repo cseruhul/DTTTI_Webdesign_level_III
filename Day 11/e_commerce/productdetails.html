@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>semiXindent Product-Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Nav Section starts here  -->
+    <nav class="navbar navbar-expand-lg bg-warning">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"><img src="images/logo.png" class="img-fluid logo-resizing"
+                    alt=""></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="product.html">Product</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active-class
+                        " href="productdetails.html">Product-Details</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Signup</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu bg-warning">
+                            <li><a class="dropdown-item same-class" href="#">My Account</a></li>
+                            <li><a class="dropdown-item same-class" href="#">Wishlist</a></li>
+                            <li><a class="dropdown-item same-class" href="login.html">Login</a></li>
+                            <li><a class="dropdown-item same-class" href="signup.html">Signup</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2  bg-warning-subtle" type="search" placeholder="Search"
+                        aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                    <button class="btn btn-outline-success addToCart-class" type="button">Add to Cart</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- Nav Section ends here  -->
+
+
+    <!-- Breadcrumb Sectioni Starts here  -->
+    <nav class="container" aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="product.html">Product</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Product Details</li>
+        </ol>
+    </nav>
+    <!-- Breadcrumb Sectioni Ends here  -->
+
+    <!-- Product Details section starts here -->
+    <section class="container">
+        <div class="row">
+            <div class="col-4">
+                <div class="img-container">
+                    <img src="images/p4.jpg" alt="product image" class="zoom-img">
+                </div>
+
+            </div>
+            <div class="col-8 bg-warning-subtle p-4">
+                <p class="h2">Ajwas Dates (আজুয়া খেজুর)</p>
+                <p class="h4">Price: BDT 1200 <del>1350</del> Taka</p>
+                <p class="h4">Available</p>
+
+                <a href="#" class="btn btn-success">Add to cart</a>
+                <p class="mt-2 p-formatter">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt unde
+                    obcaecati nisi rerum. Necessitatibus autem, quas ab veniam veritatis rem quam voluptate magni
+                    officia repellat iusto ad impedit a sapiente eligendi eius ipsam obcaecati. Quam blanditiis nisi
+                    minus repellendus nesciunt earum tenetur ab in quibusdam sint mollitia debitis nobis a autem hic
+                    excepturi, non sit temporibus eum corrupti aut? Commodi eaque esse, asperiores, est consectetur
+                    corrupti, sint quo veniam aliquid eius neque? Nobis officiis eaque nemo sapiente perferendis, cumque
+                    adipisci id aspernatur doloribus totam rem obcaecati! Ullam praesentium ipsam officia iusto aperiam?
+                    Quas, sed nisi id vel nostrum reiciendis ullam. Lorem ipsum dolor sit amet consectetur adipisicing
+                    elit. Dolorum, repudiandae accusantium? Eos, maiores odit laborum quam assumenda ad! Tempora beatae
+                    necessitatibus voluptas voluptatum possimus quo ipsa ullam eos explicabo, eum iure commodi,
+                    doloribus libero dolore provident, fugiat consequuntur quaerat ab blanditiis pariatur at. Distinctio
+                    iusto est enim vel atque id!</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- Product Details section ends here -->
+
+    <!-- Footer Section Starts here  -->
+    <footer class="container-fluid bg-warning py-4">
+        <div class="top-class text-center">
+            <p class="h3" id="date_time_place"><b>Time</b></p>
+        </div>
+        <div class="bottom-class text-center">
+            <p><b>Copyright &copy; 2026 All right reserved to semicolonDotCom | Powered by semiXindent.</b></p>
+        </div>
+    </footer>
+    <!-- Footer Section Ends here  -->
+
+    <script src="script/scipt.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
